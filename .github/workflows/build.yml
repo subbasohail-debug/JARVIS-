@@ -18,6 +18,10 @@ jobs:
         if [ -f JARVIS-CLEAN.zip ]; then
           unzip -o JARVIS-CLEAN.zip
         fi
+        if [ -d "JARVIS-CLEAN" ]; then
+          cp -r JARVIS-CLEAN/* .
+          cp -r JARVIS-CLEAN/.github .
+        fi
 
     - name: Set up JDK 17
       uses: actions/setup-java@v4
