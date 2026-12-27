@@ -15,8 +15,8 @@ jobs:
 
     - name: Extract project ZIP
       run: |
-        if [ -f JARVIS.zip ]; then
-          unzip -o JARVIS.zip
+        if [ -f JARVIS-CLEAN.zip ]; then
+          unzip -o JARVIS-CLEAN.zip
         fi
 
     - name: Set up JDK 17
